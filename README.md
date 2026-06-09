@@ -55,7 +55,7 @@ That's it. No configuration files. No code. It just works.
 
 | Resource | Operations |
 |----------|------------|
-| Default | GET Get account extensions data by account ID, GET Get extension data by account ID and extension number |
+| Default | Get account extensions data by account id, Get extension data by account id and extension number |
 
 ---
 
